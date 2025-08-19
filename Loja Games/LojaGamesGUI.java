@@ -1,10 +1,10 @@
-import javax.swing.*;
 import java.awt.*;
 import java.math.BigDecimal;
 import java.text.NumberFormat;
-import java.util.Locale;
 import java.util.Arrays;
 import java.util.List;
+import java.util.Locale;
+import javax.swing.*;
 
 public class LojaGamesGUI extends JFrame {
     private JList<Game> listaGames;
@@ -25,7 +25,7 @@ public class LojaGamesGUI extends JFrame {
         setLayout(new BorderLayout(10, 10));
 
         // Cliente
-        clienteAtual = new Cliente("Thay", "thay@example.com", new BigDecimal("500.00"));
+        clienteAtual = new Cliente("Mateus", "mateus@gmail.com", new BigDecimal("2000.00"));
 
         // Componentes
         inicializarComponentes();
@@ -156,3 +156,4 @@ public class LojaGamesGUI extends JFrame {
         SwingUtilities.invokeLater(LojaGamesGUI::new);
     }
 }
+
